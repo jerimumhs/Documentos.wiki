@@ -1,4 +1,3 @@
-# Código de Conduta
 ### [Jerimum Hackerspace](http://jerimumhacker.space)
 ___
 
