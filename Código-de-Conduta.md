@@ -6,6 +6,7 @@ ___
 
 Ele cria expectativas de comportamento nos nossos espaços, tanto virtuais quanto presenciais. Um código de conduta encoraja pessoas que já tiveram experiências ruins anteriormente a participarem dos nossos eventos. Ele dá aos organizadores/voluntários instruções de como lidar com situações de assédio rapidamente, com o mínimo de repercussão nos eventos.
 
+___
 
 **1. Política livre de assédio**
 Os canais signatários deste guia são locais livres de assédio, opressão e preconceitos.
